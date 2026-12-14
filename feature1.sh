@@ -26,7 +26,6 @@ show_strength_indicator() {
         echo "Strength: Very Strong"
     fi
 
-    # Each block represents 10 points.
     printf "["
     for ((i=0; i<10; i++)); do
         if (( i < score / 10 )); then
