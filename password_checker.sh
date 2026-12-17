@@ -6,7 +6,7 @@
 # Find the folder this script is in, so the feature files can be found
 FOLDER="$(dirname "$0")"
 
-# Load the two feature files (this makes their functions available)
+# Load the 6 feature files (this makes their functions available)
 source "$FOLDER/Feature1.sh"
 source "$FOLDER/Feature2.sh"
 
