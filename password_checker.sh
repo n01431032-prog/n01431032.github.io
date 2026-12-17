@@ -9,6 +9,10 @@ FOLDER="$(dirname "$0")"
 # Load the 6 feature files (this makes their functions available)
 source "$FOLDER/Feature1.sh"
 source "$FOLDER/Feature2.sh"
+source "$FOLDER/Feature3.sh"
+source "$FOLDER/Feature4.sh"
+source "$FOLDER/Feature5.sh"
+source "$FOLDER/Feature6.sh"
 
 # Shows a yes/no for a character type
 show_yes_no() {
